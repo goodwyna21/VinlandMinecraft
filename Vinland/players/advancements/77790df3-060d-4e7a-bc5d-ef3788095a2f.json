@@ -1206,6 +1206,7 @@
       "cooked_beef": "2026-07-26 04:13:09 -0500",
       "baked_potato": "2026-07-25 23:17:04 -0500",
       "golden_carrot": "2026-07-26 04:21:12 -0500",
+      "apple": "2026-08-02 01:06:26 -0500",
       "cooked_rabbit": "2026-07-25 20:13:53 -0500",
       "cooked_chicken": "2026-07-26 03:43:43 -0500",
       "enchanted_golden_apple": "2026-07-26 04:19:30 -0500",
@@ -3949,6 +3950,54 @@
   "minecraft:recipes/combat/spectral_arrow": {
     "criteria": {
       "has_glowstone_dust": "2026-07-29 00:48:46 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-08-02 01:48:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/green_dye": {
+    "criteria": {
+      "has_cactus": "2026-08-02 01:48:57 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_ice": {
+    "criteria": {
+      "has_packed_ice": "2026-08-02 01:49:35 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/raw_iron": {
+    "criteria": {
+      "has_raw_iron_block": "2026-08-02 03:41:27 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/spyglass": {
+    "criteria": {
+      "has_amethyst_shard": "2026-08-02 04:24:14 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/calibrated_sculk_sensor": {
+    "criteria": {
+      "has_amethyst_shard": "2026-08-02 04:24:14 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tinted_glass": {
+    "criteria": {
+      "has_amethyst_shard": "2026-08-02 04:24:14 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/amethyst_block": {
+    "criteria": {
+      "has_amethyst_shard": "2026-08-02 04:24:14 -0500"
     },
     "done": true
   },
