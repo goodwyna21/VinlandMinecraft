@@ -1,0 +1,11 @@
+# ignore everything
+*
+
+# allow .gitignore
+!.gitignore
+
+# allow Vinland
+!Vinland/
+
+# allow Creative Testing World
+!Vinland_Save_Duplicate/
